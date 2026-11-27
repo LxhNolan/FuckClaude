@@ -1,6 +1,7 @@
 ---
 /**
- * Header social icons (Xiaohongshu / Douyin / X) next to the GitHub link.
+ * Social icons (Xiaohongshu / Douyin / X) next to the GitHub link in the desktop
+ * header; the `drawer` variant sits at the end of the mobile menu panel.
  * Every icon is a normal click-through link; on hover-capable devices a
  * popover shows a QR code so all three profiles can also be followed by
  * scanning with the matching app. QR SVGs are generated at build time with
@@ -12,8 +13,10 @@ import { useTranslations, type Lang } from '../i18n/ui';
 
 interface Props {
   lang: Lang;
+  variant?: 'drawer';
 }
-const { lang } = Astro.props;
+const { lang, variant } = Astro.props;
+const rootClass = variant === 'drawer' ? 'socials socials--drawer' : 'socials';
 const t = useTranslations(lang);
 
 const items = await Promise.all(
@@ -29,7 +32,7 @@ const items = await Promise.all(
 );
 ---
 
-<ul class="socials">
+<ul class={rootClass}>
   {
     items.map((s) => (
       <li class="social" style={`--brand: ${s.color}`}>

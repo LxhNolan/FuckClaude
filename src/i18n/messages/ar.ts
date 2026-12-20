@@ -2,6 +2,8 @@ export default {
   'meta.title': 'Fuck Claude | هل أنت «مستخدم من سوريا» لـ Claude؟',
   'meta.description':
     'افحص منطقة وقت النظام ولغة المتصفح والإعداد الإقليمي لـ Intl وإزاحة UTC+3 وتسريبات WebRTC وأسلوب emoji لمعرفة ما إذا كان Claude Code سيصنّفك «مستخدم من سوريا». يبقى هذا الفحص داخل متصفحك. فحص نقاء IP المنفصل يرسل IP الخروج عبر /api/ip.',
+  'meta.keywords':
+    'fuck claude, fuck darioamodei, fuck dario amodei, darioamodei, dario amodei, fuck anthropic, fuckanthropic, boycott anthropic, declaude, claude china user',
 
   'nav.title': 'Fuck Claude',
   'nav.guides': 'أدلة تجنّب الحظر',
@@ -291,7 +293,7 @@ export default {
   'footer.disclaimer':
     'للمرجعية فقط، استناداً إلى تقارير هندسة عكسية عامة. ليس بياناً أو نصيحة رسمية.',
   'footer.license':
-    'مفتوح المصدر تحت رخصة MIT — يجب أن تحتفظ إعادة التوزيع بإشعار المشروع الأصلي.',
+    'MIT-FC 1.0 — يجب أن تحتفظ إعادة التوزيع بإشعار المشروع الأصلي.',
   'footer.repo': 'المشروع الأصلي',
   'footer.privacy': 'الخصوصية',
   'footer.terms': 'الشروط',
@@ -616,5 +618,32 @@ export default {
   'whoami.rule.ip-network-type.title': 'توقّع IP سكني',
   'whoami.rule.ip-network-type.match': 'يبدو المخرج سكنياً ولم يُوسَم كوكيل/VPN.',
   'whoami.rule.ip-network-type.mismatch': 'يبدو المخرج كمركز بيانات أو وكيل/VPN.',
-
+  'nav.license': 'رخصة MIT-FC',
+  'nav.license.desc': 'أنشئ نص LICENSE لرخصة MIT-FC 1.0 وشارة README.',
+  'license.meta.title': 'MIT-FC 1.0 — رخصة MIT (Fuck Claude)',
+  'license.meta.description':
+    'تستند MIT-FC 1.0 إلى MIT وهي مجانية للاستخدام التجاري للمطورين البشر والشركات في كل المناطق الزمنية، مع استثناء Anthropic, PBC والشركات التابعة لها والزواحف وتدريب النماذج أو تقطيرها فقط. أنشئ LICENSE وشارة README.',
+  'license.title': 'MIT-FC 1.0 — MIT (Fuck Claude) License',
+  'license.tagline': 'Free for every timezone — except Anthropic.',
+  'license.explain':
+    'تستند MIT-FC 1.0 إلى رخصة MIT. وهي مجانية للاستخدام التجاري للمطورين البشر والشركات في كل المناطق الزمنية. ويستثني المنح فقط Anthropic, PBC والشركات التابعة لها والزواحف وتدريب النماذج أو تقطيرها.',
+  'license.note':
+    'لأن هذه الرخصة تستثني جهة محددة، فهي رخصة Source-Available وليست رخصة مفتوحة المصدر معتمدة من OSI. هذه الصفحة ليست استشارة قانونية رسمية.',
+  'license.generator.title': 'مولّد LICENSE',
+  'license.generator.lead':
+    'أدخل سنة حقوق النشر واسم المالك. يتحدث نص الرخصة أثناء الكتابة. ثم انسخ LICENSE كاملاً أو Markdown شارة README.',
+  'license.year': 'سنة حقوق النشر',
+  'license.holder': 'مالك حقوق النشر',
+  'license.holder.placeholder': 'اسمك أو مؤسستك',
+  'license.copy': 'نسخ نص LICENSE كاملاً',
+  'license.copyBadge': 'نسخ Markdown شارة README على GitHub',
+  'license.copied': 'نُسخ!',
+  'license.badgePreview': 'Markdown شارة README (يربط إلى https://fuck-claude.vercel.app/license):',
+  'license.verbatim':
+    'يبقى نص LICENSE أدناه بالإنجليزية. يتغير فقط عام حقوق النشر واسم المالك.',
+  'license.home.kicker': 'رخصة المصدر',
+  'license.home.title': 'MIT-FC 1.0 — Free for every timezone, except Anthropic.',
+  'license.home.body':
+    'اعتمد MIT-FC 1.0 لمستودعك: أنشئ LICENSE وانسخ شارة README بنقرة واحدة.',
+  'license.home.cta': 'إنشاء LICENSE ←',
 } satisfies Record<string, string>;

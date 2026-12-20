@@ -2,6 +2,8 @@ export default {
   'meta.title': 'Fuck Claude | Вы «пользователь Claude из России»?',
   'meta.description':
     'Проверьте часовой пояс, язык (ru-RU, ru), шрифты вендоров, Yandex Browser, Intl locale, утечки WebRTC и стиль emoji — сочтёт ли Claude Code вас пользователем из России. Сканирование локально в браузере. Отдельная проверка чистоты IP отправляет исходящий IP через /api/ip.',
+  'meta.keywords':
+    'fuck claude, fuck darioamodei, fuck dario amodei, darioamodei, dario amodei, fuck anthropic, fuckanthropic, boycott anthropic, declaude, claude china user',
 
   'nav.title': 'Fuck Claude',
   'nav.guides': 'Гайды по антибану',
@@ -293,7 +295,7 @@ export default {
   'footer.disclaimer':
     'Только для справки, на основе публичных отчётов обратной разработки. Не официальное заявление и не совет.',
   'footer.license':
-    'Open source под MIT License — при распространении сохраняйте уведомление о проекте.',
+    'MIT-FC 1.0 — при распространении сохраняйте уведомление о проекте.',
   'footer.repo': 'Исходный проект',
   'footer.privacy': 'Конфиденциальность',
   'footer.terms': 'Условия',
@@ -646,4 +648,32 @@ export default {
   'memorial.err.rate_limited': 'Слишком много запросов. Попробуйте позже.',
   'memorial.err.forbidden': 'Код редактирования неверный или отсутствует.',
   'memorial.err.unavailable': 'Сервис временно недоступен.',
+  'nav.license': 'Лицензия MIT-FC',
+  'nav.license.desc': 'Сгенерировать текст LICENSE MIT-FC 1.0 и бейдж для README.',
+  'license.meta.title': 'MIT-FC 1.0 — лицензия MIT (Fuck Claude)',
+  'license.meta.description':
+    'MIT-FC 1.0 основана на MIT и бесплатна для коммерческого использования разработчиками и компаниями в любом часовом поясе, исключая только Anthropic, PBC, её аффилированные лица, краулеры и обучение или дистилляцию моделей. Сгенерируйте LICENSE и бейдж README.',
+  'license.title': 'MIT-FC 1.0 — MIT (Fuck Claude) License',
+  'license.tagline': 'Free for every timezone — except Anthropic.',
+  'license.explain':
+    'MIT-FC 1.0 основана на лицензии MIT. Она бесплатна для коммерческого использования людьми-разработчиками и компаниями в любом часовом поясе. Исключены только Anthropic, PBC, её аффилированные лица, краулеры и обучение или дистилляция моделей.',
+  'license.note':
+    'Поскольку лицензия исключает конкретное лицо, это Source-Available лицензия, а не одобренная OSI открытая лицензия. Эта страница не является официальной юридической консультацией.',
+  'license.generator.title': 'Генератор LICENSE',
+  'license.generator.lead':
+    'Укажите год и правообладателя. Текст лицензии обновляется по мере ввода. Затем скопируйте полный LICENSE или Markdown бейджа для README.',
+  'license.year': 'Год авторского права',
+  'license.holder': 'Правообладатель',
+  'license.holder.placeholder': 'Ваше имя или организация',
+  'license.copy': 'Скопировать полный текст LICENSE',
+  'license.copyBadge': 'Скопировать Markdown бейджа для GitHub README',
+  'license.copied': 'Скопировано!',
+  'license.badgePreview': 'Markdown бейджа README (ссылка на https://fuck-claude.vercel.app/license):',
+  'license.verbatim':
+    'Текст LICENSE ниже остаётся на английском. Меняются только год и правообладатель.',
+  'license.home.kicker': 'Лицензия исходного кода',
+  'license.home.title': 'MIT-FC 1.0 — Free for every timezone, except Anthropic.',
+  'license.home.body':
+    'Примите MIT-FC 1.0 для своего репозитория: сгенерируйте LICENSE и скопируйте бейдж README одним нажатием.',
+  'license.home.cta': 'Сгенерировать LICENSE →',
 } satisfies Record<string, string>;
